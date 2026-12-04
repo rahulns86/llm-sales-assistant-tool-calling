@@ -149,7 +149,7 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
-# Environments
+# Environments other topics 
 .env
 .envrc
 .venv
@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local practice files (kept on disk, not published)
+_archive_practice/
+.env.example
